@@ -5,12 +5,12 @@
   "wearBuff": [],
   "targetBuff": [],
   "hitEffect": "",
-  "skillId": [],
+  "skillId": [
+    1110000011
+  ],
   "skillIdP": [],
   "wearSkill": [],
-  "spawnBullet": [
-    1111200010
-  ],
+  "spawnBullet": [],
   "buffLayer": [],
   "skillCurrentCooldownChange": [],
   "spreadAilment": [],

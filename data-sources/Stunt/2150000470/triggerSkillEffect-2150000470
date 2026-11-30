@@ -19,5 +19,6 @@
   "spreadRadius": [],
   "spreadTarget": 0,
   "spreadEffect": [],
-  "buffWeight": []
+  "buffWeight": [],
+  "sourceBuffNotConsumed": 1
 }

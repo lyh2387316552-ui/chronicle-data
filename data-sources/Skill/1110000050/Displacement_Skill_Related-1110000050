@@ -1,5 +1,5 @@
 {
-  "__delete": true,
+  "__active": true,
   "isAssault": 0,
   "assaultMaxAngle": 0,
   "assaultParam": [],
@@ -12,5 +12,8 @@
   "resDisTime": -1,
   "effectMigration": [],
   "effectRotation": 0,
-  "assaultSpeed": 0
+  "chargeStagnation": 0,
+  "onlyMoveForward": 0,
+  "assaultSpeed": 0,
+  "assaultTargetRange": []
 }

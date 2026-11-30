@@ -1,9 +1,7 @@
 {
   "__active": true,
   "repeatAmmo": 0,
-  "assistStunt": [
-    2120000110
-  ],
+  "assistStunt": [],
   "mentStateChance": 0,
   "skillOverlapAvoid": []
 }

@@ -1,5 +1,6 @@
 {
   "__active": true,
   "conditionBuffArr": [],
-  "conditionObjectArr": []
+  "conditionObjectArr": [],
+  "conditionBuffNumArr": []
 }

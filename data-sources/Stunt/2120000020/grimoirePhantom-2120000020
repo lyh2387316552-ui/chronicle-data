@@ -3,11 +3,13 @@
   "phantomCount": 1,
   "phantomPosition": 0,
   "phantomLimit": 1,
-  "phantomDamageModifier": 0.4,
+  "phantomDamageModifier": 0.7,
   "phantomCastSpeedModifier": 1,
   "phantomCooldown": 1,
   "phantomDuration": 4000,
   "phantomOffset": [],
   "phantomFollowsOwner": 0,
-  "phantomConsumesMana": 0
+  "phantomConsumesMana": 0,
+  "phantasmSize": 1,
+  "isPhantasmSizeAffectedByCount": 0
 }

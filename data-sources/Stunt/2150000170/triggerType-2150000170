@@ -7,6 +7,6 @@
   "triggerValue2": [],
   "skillAttackMode": [],
   "gettriggerTargetCon": "bullet.config.ammoMainTag.includes(1)",
-  "gettriggeChance": "0.2",
+  "gettriggeChance": "0",
   "triggerFilterType": 0
 }

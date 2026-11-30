@@ -9,11 +9,11 @@
     "0"
   ],
   "extraEffect": [
-    10282,
-    10146
+    [10146],
+    [10282]
   ],
   "extraTime": [
-    "0",
+    "1",
     "1"
   ],
   "extraConsumeBuff": [
@@ -29,7 +29,7 @@
     0
   ],
   "extraConsumeRandomBuff": [
-    "1",
-    ""
+    "",
+    "1"
   ]
 }

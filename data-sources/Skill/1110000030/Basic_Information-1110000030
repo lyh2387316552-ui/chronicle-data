@@ -9,7 +9,9 @@
   "detailedDesc": "",
   "skillIcon": "linshi/1",
   "normalTag": [
-    1
+    1,
+    6,
+    23
   ],
   "attackSpeed": 1,
   "moreDamage": [],

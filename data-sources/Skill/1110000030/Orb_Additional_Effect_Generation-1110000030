@@ -7,7 +7,7 @@
     "0"
   ],
   "extraEffect": [
-    10146
+    [10146]
   ],
   "extraTime": [
     "1"
@@ -20,5 +20,8 @@
   ],
   "extraEffectCD": [
     0
+  ],
+  "extraConsumeRandomBuff": [
+    ""
   ]
 }

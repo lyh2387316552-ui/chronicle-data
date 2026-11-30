@@ -6,7 +6,12 @@
   "text": "占位技能",
   "skillIcon": "",
   "bundlingStunts": [],
+  "mainTag": 2,
   "normalTag": [
+    0,
+    3,
+    7,
+    17,
     10
   ],
   "skillLevelAdd": 0

@@ -1,27 +1,31 @@
 {
   "__active": true,
   "extraTpye": [
-    3,
-    0
+    0,
+    3
   ],
   "extraConsume": [
-    "Math.min((a.ruinImbue+a.insightImbue+a.pierceImbue+a.chaosImbue+a.swiftImbue),(3+a.pierceImbueLimit))",
-    "0"
+    "0",
+    "Math.min((a.ruinImbue+a.insightImbue+a.pierceImbue+a.chaosImbue+a.swiftImbue),(3+a.pierceImbueLimit))"
   ],
   "extraEffect": [
-    10293,
-    10146
+    [
+      10146
+    ],
+    [
+      10293
+    ]
   ],
   "extraTime": [
-    "val",
-    "1"
+    "1",
+    "val"
   ],
   "extraConsumeBuff": [
-    200003,
-    0
+    0,
+    200003
   ],
   "extraGroupID": [
-    1,
+    0,
     0
   ],
   "extraEffectCD": [
@@ -29,7 +33,7 @@
     0
   ],
   "extraConsumeRandomBuff": [
-    "200000-200001-200002-200003-200004",
-    ""
+    "",
+    "200000-200001-200002-200003-200004"
   ]
 }

@@ -1,7 +1,8 @@
 {
   "__active": true,
   "triggerTimeDelay": 0,
-  "startCd": 200,
-  "cd": 200,
-  "cd2": 200
+  "startCd": 0,
+  "cd": 0,
+  "cd2": 0,
+  "targetCd": 0
 }

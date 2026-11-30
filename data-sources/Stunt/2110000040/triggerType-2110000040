@@ -7,7 +7,6 @@
   ],
   "triggerValue2": [],
   "skillAttackMode": [],
-  "gettriggerTargetCon": "bullet.bulletId!=1111200010&&!!target.bingDongTimerId",
-  "gettriggeChance": "1",
+  "gettriggeChance": "attacker.bladeChance",
   "triggerFilterType": 0
 }

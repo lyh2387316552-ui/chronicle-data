@@ -4,6 +4,7 @@
   "triggerValue": [],
   "triggerValue2": [],
   "skillAttackMode": [],
+  "gettriggerTargetCon": "attacker.roleItemId==12",
   "gettriggeChance": "1",
   "triggerFilterType": 0
 }

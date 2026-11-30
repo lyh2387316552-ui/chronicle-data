@@ -2,12 +2,14 @@
   "__active": true,
   "phantomCount": 1,
   "phantomPosition": 0,
-  "phantomLimit": 3,
+  "phantomLimit": 2,
   "phantomDamageModifier": 1,
   "phantomCastSpeedModifier": 1,
   "phantomCooldown": 1,
   "phantomDuration": 4000,
   "phantomOffset": [],
   "phantomFollowsOwner": 0,
-  "phantomConsumesMana": 0
+  "phantomConsumesMana": 0,
+  "phantasmSize": 0,
+  "isPhantasmSizeAffectedByCount": 0
 }

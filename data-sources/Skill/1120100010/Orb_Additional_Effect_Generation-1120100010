@@ -7,16 +7,16 @@
     "2 * Math.floor(a.ruinImbue / 2)"
   ],
   "extraEffect": [
-    10113
+    [10113]
   ],
   "extraTime": [
     "val/2"
   ],
   "extraConsumeBuff": [
-    200000
+    200001
   ],
   "extraGroupID": [
-    1
+    0
   ],
   "extraEffectCD": [
     0

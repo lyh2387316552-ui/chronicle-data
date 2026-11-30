@@ -9,8 +9,8 @@
     "1"
   ],
   "extraEffect": [
-    10021,
-    0
+    [10021],
+    [0]
   ],
   "extraTime": [
     "val",

@@ -5,5 +5,7 @@
   "extraEffect": [],
   "extraTime": [],
   "extraConsumeBuff": [],
-  "extraGroupID": []
+  "extraGroupID": [],
+  "extraEffectCD": [],
+  "extraConsumeRandomBuff": []
 }

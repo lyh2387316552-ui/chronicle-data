@@ -1,27 +1,31 @@
 {
   "__active": true,
   "extraTpye": [
-    3,
-    0
+    0,
+    3
   ],
   "extraConsume": [
-    "-1",
-    "0"
+    "0",
+    "-1"
   ],
   "extraEffect": [
-    10293,
-    10146
+    [
+      10146
+    ],
+    [
+      10293
+    ]
   ],
   "extraTime": [
-    "val",
-    "1"
+    "1",
+    "val"
   ],
   "extraConsumeBuff": [
-    200003,
-    0
+    0,
+    200003
   ],
   "extraGroupID": [
-    1,
+    0,
     0
   ],
   "extraEffectCD": [

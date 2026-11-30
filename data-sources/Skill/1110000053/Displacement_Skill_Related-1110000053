@@ -15,7 +15,7 @@
   "resDisTime": -1,
   "effectMigration": [],
   "effectRotation": 0,
-  "chargeStagnation": 0,
+  "chargeStagnation": 1,
   "onlyMoveForward": 0,
   "assaultSpeed": 800,
   "assaultTargetRange": [
