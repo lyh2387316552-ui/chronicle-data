@@ -4,7 +4,7 @@
   "triggerValue": [],
   "triggerValue2": [],
   "skillAttackMode": [],
-  "gettriggerTargetCon": "bullet.bulletId==1121100100",
+  "gettriggerTargetCon": "bullet.bulletId==1121100100&&target.operateId==null",
   "gettriggeChance": "1",
   "triggerFilterType": 0
 }

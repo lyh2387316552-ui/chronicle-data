@@ -6,9 +6,12 @@
   "targetBuff": [],
   "hitEffect": "",
   "skillId": [
-    1120100080
+    1120100080,
+    1120200080
   ],
-  "skillIdP": [],
+  "skillIdP": [
+    1
+  ],
   "wearSkill": [],
   "spawnBullet": [],
   "buffLayer": [
@@ -19,5 +22,6 @@
   "spreadRadius": [],
   "spreadTarget": 0,
   "spreadEffect": [],
-  "buffWeight": []
+  "buffWeight": [],
+  "sourceBuffNotConsumed": 0
 }

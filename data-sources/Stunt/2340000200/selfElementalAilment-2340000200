@@ -1,5 +1,5 @@
 {
   "__active": true,
   "elementGroundType": 2,
-  "elementEffectValue": "4000*attacker.imposeIncreaseFreezeDuration"
+  "elementEffectValue": "4000*a.imposeIncreaseFreezeDuration"
 }

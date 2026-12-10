@@ -4,10 +4,12 @@
     3
   ],
   "extraConsume": [
-    "2 * Math.floor(a.ruinImbue / 2)"
+    "2 * Math.floor(a.getBuffStackTimes(200000) / 2)"
   ],
   "extraEffect": [
-    [10113]
+    [
+      10113
+    ]
   ],
   "extraTime": [
     "val/2"

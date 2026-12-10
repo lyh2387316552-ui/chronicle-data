@@ -6,7 +6,7 @@
   ],
   "extraConsume": [
     "0",
-    "Math.min((a.ruinImbue+a.insightImbue+a.pierceImbue+a.chaosImbue+a.swiftImbue),(3+a.pierceImbueLimit))"
+    "Math.min((a.getBuffStackTimes(200000)+a.getBuffStackTimes(200001)+a.getBuffStackTimes(200002)+a.getBuffStackTimes(200003)+a.getBuffStackTimes(200004)),(3+a.insightImbueLimit))"
   ],
   "extraEffect": [
     [

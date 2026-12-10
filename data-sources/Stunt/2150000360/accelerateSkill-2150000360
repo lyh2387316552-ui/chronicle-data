@@ -1,4 +1,6 @@
 {
-  "__delete": true,
-  "skillCd": []
+  "__active": true,
+  "skillCd": [],
+  "randomCd": 0,
+  "typeCd": 0
 }

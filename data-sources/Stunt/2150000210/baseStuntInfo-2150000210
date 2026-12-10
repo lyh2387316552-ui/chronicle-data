@@ -5,7 +5,9 @@
   "name": "法术暴击时概率软弱",
   "text": "法术暴击时概率软弱",
   "skillIcon": "",
-  "bundlingStunts": [],
+  "bundlingStunts": [
+    2150000200
+  ],
   "mainTag": 2,
   "normalTag": [],
   "skillLevelAdd": 0

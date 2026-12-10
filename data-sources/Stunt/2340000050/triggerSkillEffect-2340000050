@@ -1,7 +1,7 @@
 {
   "__active": true,
   "sourceBuff": [
-    200000
+    200001
   ],
   "deleteSourceBuff": 1,
   "wearBuff": [],
@@ -19,5 +19,6 @@
   "spreadRadius": [],
   "spreadTarget": 0,
   "spreadEffect": [],
-  "buffWeight": []
+  "buffWeight": [],
+  "sourceBuffNotConsumed": 0
 }
